@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="27354_MUNYANEZA_MANZI_SARTO:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/27354_MUNYANEZA_MANZI_SARTO_jar</output-path>
+    <root id="archive" name="27354_MUNYANEZA_MANZI_SARTO.jar">
+      <element id="module-output" name="27354_MUNYANEZA_MANZI_SARTO" />
+    </root>
+  </artifact>
+</component>

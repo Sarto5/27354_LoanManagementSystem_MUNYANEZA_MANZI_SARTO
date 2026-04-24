@@ -1,0 +1,4 @@
+FROM openjdk:17
+WORKDIR /app
+COPY 27354_MUNYANEZA_MANZI_SARTO.jar /app
+CMD ["java", "-jar", "27354_MUNYANEZA_MANZI_SARTO.jar"]
